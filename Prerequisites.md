@@ -1,4 +1,4 @@
-Besides Python 3, you'll need [PuLP](https://pythonhosted.org/PuLP/main/installing_pulp_at_home.html#installation) and [GLPK](https://www.gnu.org/software/glpk/) installed. It appears that on Mac, [Tkinter](https://wiki.python.org/moin/TkInter) will also need to be installed.
+Besides Python 3, you'll need [PuLP](https://pythonhosted.org/PuLP/main/installing_pulp_at_home.html#installation) and [GLPK](https://www.gnu.org/software/glpk/) installed. If you have trouble installing GLPK, see the README pdf for a work-around. It appears that on Mac OS, [Tkinter](https://wiki.python.org/moin/TkInter) will also need to be installed. 
 
 ## Notes:
 ### Windows
