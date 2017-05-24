@@ -20,4 +20,4 @@ http://bohumirzamecnik.cz/blog/2014/install-tkinter-with-python-3-on-mac/
 
 ### Linux
 
-See [here](https://scaron.info/blog/linear-programming-in-python-with-pulp.html) for how to instal on Debian or Ubuntu.
+See [here](https://scaron.info/blog/linear-programming-in-python-with-pulp.html) for how to install on Debian or Ubuntu.
